@@ -6,7 +6,7 @@
   </h1>
 
   <p style="font-size: 1.1em; color: #555;">
-    Passionate Developer • Cybersecurity Enthusiast • CEH Certified
+    Passionate Developer • Cybersecurity Enthusiast 
   </p>
 
   <table style="margin: auto; border: none;">
